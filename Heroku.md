@@ -1,0 +1,1 @@
+See this issue for a long-running discussion about usage with Heroku ([#14](https://github.com/rgeo/activerecord-postgis-adapter/issues/14)). 
